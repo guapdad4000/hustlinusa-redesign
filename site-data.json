@@ -1,0 +1,162 @@
+{
+  "brand": {
+    "name": "Hustlin USA",
+    "subtitle": "Activewear, streetwear, and statement pieces built from hustle culture.",
+    "tagline": "And It Don't Stop.",
+    "founded": "2002",
+    "phone": "1-916-560-0008",
+    "about": [
+      "Hustlin USA was established in 2002 and built around a mindset of relentless effort, confidence, and personal style.",
+      "Founder Anthony Michael Hargain brings a background that spans Division I football and basketball at the University of Oregon, an NFL career, and later leadership in finance.",
+      "The existing brand positioning centers on activewear for Harley Davidson enthusiasts, poker players, billiard players, and athletes around the world."
+    ]
+  },
+  "heroImages": [
+    "https://www.hustlinusa.com/v/vspfiles/assets/images/copy%20of%20hustlin%20folder%20021.jpg",
+    "https://www.hustlinusa.com/v/vspfiles/photos/WK8500-1.jpg",
+    "https://www.hustlinusa.com/v/vspfiles/photos/HS8500-1.jpg",
+    "https://www.hustlinusa.com/v/vspfiles/photos/NA3500-1.jpg"
+  ],
+  "featured": [
+    {
+      "code": "WS8100 NW",
+      "title": "Hustlin USA Work Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "65% Polyester / 35% Cotton Full Front Button Up Machine Wash Tumble Dry",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WS8100 NW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WS8100 NW"
+    },
+    {
+      "code": "WK8500",
+      "title": "Hustlin USA Work Jacket",
+      "price": "$150.00",
+      "category": "Jackets",
+      "description": "Contructed from durable cotton canvas with tripple stitching. Corduroy Collar Metal Zippers Two-Snap Sleeves for adjustability",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WK8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WK8500"
+    },
+    {
+      "code": "HS8500",
+      "title": "Hustlin USA Hoodie",
+      "price": "$60.00",
+      "category": "Jackets",
+      "description": "10 Oz. 100% Cotton Screen Print Logo on Chest and Arm Heavy Weight Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HS8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HS8500"
+    },
+    {
+      "code": "NA3500",
+      "title": "Hustlin USA New Age Trucker Hat",
+      "price": "$35.00",
+      "category": "Hats",
+      "description": "Stretchable Polyester mesh spandex side & back, with ComfortFit design, solid colors, 6 panel, mid profile, hard buckram with silver undervisor. Stetches to fit a wide variety of head sizes comfortably. Materials: 55% Polyester 43% Cotton 2% Spandex Size: One Size Fits All : (6-7/8\" -7-1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NA3500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NA3500"
+    },
+    {
+      "code": "BB3005",
+      "title": "Original Hustlin Baseball Hat",
+      "price": "$40.00",
+      "category": "Hats",
+      "description": "Flex Fit Baseball Hat Sizes: S/M (6 3/4\" - 7 1/4) L/XL (7 1/8\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3005-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3005"
+    },
+    {
+      "code": "HB9200",
+      "title": "Hustlin for Booty Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HB9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HB9200"
+    },
+    {
+      "code": "HR9200",
+      "title": "Hustlin USA Rider Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HR9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HR9200"
+    },
+    {
+      "code": "1016211",
+      "title": "Stars and Stripes T Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/1016211-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=1016211"
+    },
+    {
+      "code": "AH2024",
+      "title": "Astro Hoody",
+      "price": "$60.00",
+      "category": "Women's",
+      "description": "100% Polyester Dri-Fit fabric very comfortable and stylish fit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/AH2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=AH2024"
+    },
+    {
+      "code": "AKMS2025",
+      "title": "Amar Kang Memorial Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/AKMS2025-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=AKMS2025"
+    },
+    {
+      "code": "SJ8500",
+      "title": "Hustlin USA Hybrid Sport Jacket",
+      "price": "$150.00",
+      "category": "Men's",
+      "description": "Our new Hustlin USA Sport Jacket has clean lines and quilted panels for a thoroughly modern look. Great item for snowboarding or biking! 100% Polyester shell, 100% polyerster lining Zip-through cadet collar Interior zippered pocket Front zippered pockets Open hem with drawcord and toggles for adjustability",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SJ8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SJ8500"
+    },
+    {
+      "code": "8BR8701LS",
+      "title": "New! Hustlin USA 8 Ball Rack Long Sleeve Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/8BR8701LS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=8BR8701LS"
+    }
+  ],
+  "collections": [
+    {
+      "name": "Men's",
+      "description": "Core tees, outerwear, hoodies, and branded essentials."
+    },
+    {
+      "name": "Women's",
+      "description": "Fitted performance and lifestyle pieces with bold Hustlin graphics."
+    },
+    {
+      "name": "Hats",
+      "description": "Baseball caps and truckers with signature logo treatments."
+    },
+    {
+      "name": "Jackets",
+      "description": "Heavyweight layers and workwear-inspired outerwear."
+    },
+    {
+      "name": "Accessories",
+      "description": "Add-ons, statement gear, and giftable lifestyle items."
+    },
+    {
+      "name": "New Arrivals",
+      "description": "Latest releases and refreshed brand drops."
+    }
+  ],
+  "experience": [
+    "Mobile-first storefront with modern navigation and collection discovery.",
+    "Strong brand storytelling that explains the founder, legacy, and lifestyle.",
+    "Curated featured products instead of crowded legacy category sprawl.",
+    "Clear calls to action for shopping, wholesale, events, and retail locations."
+  ]
+}

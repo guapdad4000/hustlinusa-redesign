@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+body {
+  margin: 0;
+  background: #0a0a0a;
+  font-family: 'Manrope', sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --neon-color: #ff0033;
+  --neon-glow: rgba(255, 0, 51, 0.8);
+}
+
+@keyframes flicker {
+    0%, 18%, 22%, 25%, 53%, 57%, 100% {
+        opacity: 1;
+        filter: url(#neon-glow-filter);
+        text-shadow: 0 0 10px var(--neon-glow), 0 0 20px var(--neon-glow);
+    }
+    20%, 24%, 55% {
+        opacity: 0.3;
+        filter: none;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% { stroke-width: 10; opacity: 1; }
+    50% { stroke-width: 11; opacity: 0.85; }
+}
+
+.neon-text {
+    fill: none;
+    stroke: var(--neon-color);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    paint-order: stroke;
+    animation: flicker 4s infinite;
+}
+
+.neon-border {
+    fill: none;
+    stroke: var(--neon-color);
+    stroke-width: 10;
+    filter: url(#neon-glow-filter);
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.usa-sub {
+    font-size: 85px;
+    letter-spacing: 5px;
+}
+
+.clothing-co {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: -0.03em;
+}
+
+.glass-panel {
+  @apply bg-neutral-950/70 backdrop-blur-md border border-white/10;
+}
+
+.section-shell {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}

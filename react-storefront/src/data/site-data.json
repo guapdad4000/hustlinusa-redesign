@@ -1,0 +1,1959 @@
+{
+  "brand": {
+    "name": "Hustlin USA",
+    "subtitle": "Activewear, streetwear, and statement pieces built from hustle culture.",
+    "tagline": "And It Don't Stop.",
+    "founded": "2002",
+    "phone": "1-916-560-0008",
+    "about": [
+      "Hustlin USA was established in 2002 and built around a mindset of relentless effort, confidence, and personal style.",
+      "Founder Anthony Michael Hargain brings a background that spans Division I football and basketball at the University of Oregon, an NFL career, and later leadership in finance.",
+      "The existing brand positioning centers on activewear for Harley Davidson enthusiasts, poker players, billiard players, and athletes around the world."
+    ]
+  },
+  "heroImages": [
+    "https://www.hustlinusa.com/v/vspfiles/assets/images/copy%20of%20hustlin%20folder%20021.jpg",
+    "https://www.hustlinusa.com/v/vspfiles/photos/WK8500-1.jpg",
+    "https://www.hustlinusa.com/v/vspfiles/photos/HS8500-1.jpg",
+    "https://www.hustlinusa.com/v/vspfiles/photos/NA3500-1.jpg"
+  ],
+  "featured": [
+    {
+      "code": "WS8100 NW",
+      "title": "Hustlin USA Work Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "65% Polyester / 35% Cotton Full Front Button Up Machine Wash Tumble Dry",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WS8100 NW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WS8100 NW"
+    },
+    {
+      "code": "WK8500",
+      "title": "Hustlin USA Work Jacket",
+      "price": "$150.00",
+      "category": "Jackets",
+      "description": "Contructed from durable cotton canvas with tripple stitching. Corduroy Collar Metal Zippers Two-Snap Sleeves for adjustability",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WK8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WK8500"
+    },
+    {
+      "code": "HS8500",
+      "title": "Hustlin USA Hoodie",
+      "price": "$60.00",
+      "category": "Jackets",
+      "description": "10 Oz. 100% Cotton Screen Print Logo on Chest and Arm Heavy Weight Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HS8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HS8500"
+    },
+    {
+      "code": "NA3500",
+      "title": "Hustlin USA New Age Trucker Hat",
+      "price": "$35.00",
+      "category": "Hats",
+      "description": "Stretchable Polyester mesh spandex side & back, with ComfortFit design, solid colors, 6 panel, mid profile, hard buckram with silver undervisor. Stetches to fit a wide variety of head sizes comfortably. Materials: 55% Polyester 43% Cotton 2% Spandex Size: One Size Fits All : (6-7/8\" -7-1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NA3500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NA3500"
+    },
+    {
+      "code": "BB3005",
+      "title": "Original Hustlin Baseball Hat",
+      "price": "$40.00",
+      "category": "Hats",
+      "description": "Flex Fit Baseball Hat Sizes: S/M (6 3/4\" - 7 1/4) L/XL (7 1/8\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3005-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3005"
+    },
+    {
+      "code": "HB9200",
+      "title": "Hustlin for Booty Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HB9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HB9200"
+    },
+    {
+      "code": "HR9200",
+      "title": "Hustlin USA Rider Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HR9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HR9200"
+    },
+    {
+      "code": "1016211",
+      "title": "Stars and Stripes T Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/1016211-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=1016211"
+    },
+    {
+      "code": "AH2024",
+      "title": "Astro Hoody",
+      "price": "$60.00",
+      "category": "Women's",
+      "description": "100% Polyester Dri-Fit fabric very comfortable and stylish fit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/AH2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=AH2024"
+    },
+    {
+      "code": "AKMS2025",
+      "title": "Amar Kang Memorial Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/AKMS2025-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=AKMS2025"
+    },
+    {
+      "code": "SJ8500",
+      "title": "Hustlin USA Hybrid Sport Jacket",
+      "price": "$150.00",
+      "category": "Men's",
+      "description": "Our new Hustlin USA Sport Jacket has clean lines and quilted panels for a thoroughly modern look. Great item for snowboarding or biking! 100% Polyester shell, 100% polyerster lining Zip-through cadet collar Interior zippered pocket Front zippered pockets Open hem with drawcord and toggles for adjustability",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SJ8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SJ8500"
+    },
+    {
+      "code": "8BR8701LS",
+      "title": "New! Hustlin USA 8 Ball Rack Long Sleeve Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/8BR8701LS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=8BR8701LS"
+    }
+  ],
+  "collections": [
+    {
+      "name": "Men's",
+      "description": "Core tees, outerwear, hoodies, and branded essentials."
+    },
+    {
+      "name": "Women's",
+      "description": "Fitted performance and lifestyle pieces with bold Hustlin graphics."
+    },
+    {
+      "name": "Hats",
+      "description": "Baseball caps and truckers with signature logo treatments."
+    },
+    {
+      "name": "Jackets",
+      "description": "Heavyweight layers and workwear-inspired outerwear."
+    },
+    {
+      "name": "Accessories",
+      "description": "Add-ons, statement gear, and giftable lifestyle items."
+    },
+    {
+      "name": "New Arrivals",
+      "description": "Latest releases and refreshed brand drops."
+    }
+  ],
+  "experience": [
+    "Mobile-first storefront with modern navigation and collection discovery.",
+    "Strong brand storytelling that explains the founder, legacy, and lifestyle.",
+    "Curated featured products instead of crowded legacy category sprawl.",
+    "Clear calls to action for shopping, wholesale, events, and retail locations."
+  ],
+  "all_products": [
+    {
+      "code": "100FM2022",
+      "title": "$100 Face Mask",
+      "price": "$15.00",
+      "category": "Men's",
+      "description": "Breathable Washable Very Comfortable 100% Polyester One Size Fits Most",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/100FM2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=100FM2022"
+    },
+    {
+      "code": "1016211",
+      "title": "Stars and Stripes T Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/1016211-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=1016211"
+    },
+    {
+      "code": "282201",
+      "title": "It Donâ€™t Stop T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/282201-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=282201"
+    },
+    {
+      "code": "282202",
+      "title": "It Donâ€™t Stop Jacket",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "100% Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/282202-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=282202"
+    },
+    {
+      "code": "34ZLS",
+      "title": "3/4 Zip Long Sleeve",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Active inspired pullover performs with moisture wicking and snag resistance. -4.3 ounce 100% polyester -Cadet Collar -Dyed to match Zipper -Open cuffs and hem",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/34ZLS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=34ZLS"
+    },
+    {
+      "code": "3500 Nat =RW",
+      "title": "Hustlin New Age Trucker Hat Red/White w/ White Logo",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "Stretchable Polyester mesh spandex side & back, with ComfortFit design, solid colors, 6 panel, mid profile, hard buckram with silver undervisor. Stetches to fit a wide variety of head sizes comfortably. Materials: 55% Polyester 43% Cotton 2% Spandex Size: One Size Fits All : (6-7/8\" -7-1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/3500 NAT =RW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=3500 Nat =RW"
+    },
+    {
+      "code": "3500 Nat NW",
+      "title": "Hustlin New Age Trucker Hat Navy/White w/ White Logo",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "Stretchable Polyester mesh spandex side & back, with ComfortFit design, solid colors, 6 panel, mid profile, hard buckram with silver undervisor. Stetches to fit a wide variety of head sizes comfortably. Materials: 55% Polyester 43% Cotton 2% Spandex Size: One Size Fits All : (6-7/8\" -7-1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/3500 NAT NW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=3500 Nat NW"
+    },
+    {
+      "code": "4701HGLVT",
+      "title": "It's Not A Game, Gangster T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/4701HGLVT-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=4701HGLVT"
+    },
+    {
+      "code": "8BR8701LS",
+      "title": "New! Hustlin USA 8 Ball Rack Long Sleeve Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/8BR8701LS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=8BR8701LS",
+      "badge": "New"
+    },
+    {
+      "code": "9BR8701",
+      "title": "New! Hustlin USA 9 Ball Rack Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/9BR8701-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=9BR8701",
+      "badge": "New"
+    },
+    {
+      "code": "AH2024",
+      "title": "Astro Hoody",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "100% Polyester Dri-Fit fabric very comfortable and stylish fit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/AH2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=AH2024"
+    },
+    {
+      "code": "AKMS2025",
+      "title": "Amar Kang Memorial Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/AKMS2025-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=AKMS2025"
+    },
+    {
+      "code": "ALWCBKG1",
+      "title": "All Weather Jacket",
+      "price": "$125.00",
+      "category": "Men's",
+      "description": "Water- Resistant soft shell extra rain-shielding protection with an attached hood. 100% polyester woven shell bonded to a water-resistant film insert and a 100% polyester micro fleece lining Adjustable hood with locking drawcord to customize fit Reverse coil zipper Full-Length interior storm flap with chin guard Zippered right chest pocket Tricot-lined front zippered pockets Open Cuffs Open hem with locking drawcord",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/ALWCBKG1-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=ALWCBKG1"
+    },
+    {
+      "code": "AP1000",
+      "title": "Hustlin USA Pool Towel",
+      "price": "$15.00",
+      "category": "Men's",
+      "description": "100% cotton terry velour Soft with fringe for added style Features a grommet and hook for convenience Great for cleaning pool cues or golf balls",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/AP1000-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=AP1000"
+    },
+    {
+      "code": "ASTROH",
+      "title": "Astro Hoody",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/ASTROH-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=ASTROH"
+    },
+    {
+      "code": "BB3001",
+      "title": "Original Hustlin Baseball Hat",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Flex Fit Baseball Hat 6 panel, mid-profile, wool-like texture fitted cap. Rounded athletic shape, fused hard buckram sewn into front of 3 1/2\" crown. Materials: 63% Polyester 34% Cotton 3% Spandex Sizes: S/M (6 3/4\" - 7 1/4) L/XL (7 1/8\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3001-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3001"
+    },
+    {
+      "code": "BB3001-BG",
+      "title": "Original Hustlin USA Baseball Hat (Black with Green Logo)",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Flex Fit Hat",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3001-BG-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3001-BG"
+    },
+    {
+      "code": "BB3002",
+      "title": "Hustlin USA Original Hustlin USA Baseball Hat",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Flex Fit Baseball Hat 6 panel, mid-profile, wool-like texture fitted cap. Rounded athletic shape, fused hard buckram sewn into front of 3 1/2\" crown. Materials: 63% Polyester 34% Cotton 3% Spandex Sizes: S/M (6 3/4\" - 7 1/4) L/XL (7 1/8\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3002-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3002"
+    },
+    {
+      "code": "BB3003",
+      "title": "Original Hustlin USA Baseball Hat",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Flex Fit Hat Sizes: S/M (6 3/4\" - 7 1/4) L/XL (7 1/8\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3003-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3003"
+    },
+    {
+      "code": "BB3004",
+      "title": "Original Hustlin Baseball Hat",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Flex Fit Baseball Hat 6 panel, mid-profile, wool-like texture fitted cap. Rounded athletic shape, fused hard buckram sewn into front of 3 1/2\" crown. Materials: 63% Polyester 34% Cotton 3% Spandex Sizes: S/M (6 3/4\" - 7 1/4) L/XL (7 1/8\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3004-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3004"
+    },
+    {
+      "code": "BB3005",
+      "title": "Original Hustlin Baseball Hat",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Flex Fit Baseball Hat Sizes: S/M (6 3/4\" - 7 1/4) L/XL (7 1/8\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BB3005-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BB3005"
+    },
+    {
+      "code": "BG8BLS2022",
+      "title": "Bad Girls 8 Ball Long Sleeve",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Breathable and very comfortable fit. 100% polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BG8BLS2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BG8BLS2022"
+    },
+    {
+      "code": "BP1000",
+      "title": "Hustlin USA Back Pack",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Two large compartments plus plenty of space to stash your odds and ends 600 Denier Polyester Embroidered logo on front",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BP1000-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BP1000"
+    },
+    {
+      "code": "BS9200",
+      "title": "Hustlin USA Big Slick Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BS9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BS9200"
+    },
+    {
+      "code": "BT7701",
+      "title": "Hustlin USA 9 Ball Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BT7701-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BT7701"
+    },
+    {
+      "code": "BTS2022",
+      "title": "Busti T Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "Breathable and very comfortable fit. 100% polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/BTS2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=BTS2022"
+    },
+    {
+      "code": "CH9200",
+      "title": "California Hustlin Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/CH9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=CH9200"
+    },
+    {
+      "code": "CJ4700-GW",
+      "title": "Hustlin USA Collegiate Jacket",
+      "price": "$125.00",
+      "category": "Men's",
+      "description": "10.6 ounce, 94/42 poly/rayon/ spandex body 9-ounce, 60/40 cotton/poly sleeves and hood 100% polyester quilted lining with 2-ounce, 100% polyester fill in body and sleeve Detachable hood with dyed to match drawcord Interior pocket Rib knit collar, cuffs and hem Snap front closure Front slash pockets",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/CJ4700-GW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=CJ4700-GW"
+    },
+    {
+      "code": "CP23",
+      "title": "Checker Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/CP23-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=CP23"
+    },
+    {
+      "code": "DB1000 BL",
+      "title": "Hustlin USA Duffle Bag",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Our Highest grade 600 denier polyester Deminsions: 23.75\"w x 13\"h x 11.5\"d Embroidered logo on side",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/DB1000 BL-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=DB1000 BL"
+    },
+    {
+      "code": "DF7500-NW",
+      "title": "Hustlin USA Dri Fit Hoodie",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "100% Polyester Logo on Chest and Arm Very comfortable",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/DF7500-NW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=DF7500-NW"
+    },
+    {
+      "code": "DFZH",
+      "title": "Dri Fit Zipper Hooded Sweat Shirt",
+      "price": "$75.00",
+      "category": "Men's",
+      "description": "With colorblock raglan sleeves, this varsity-inspired jacket wicks moisture and fights static. 100% polyester Tag-free label Three-panel hood Self-fabric hood lining Taped neck Dyed-to-match drawcords with metal tips Raglan sleeves 2x2 rib knit cuffs with yarn dye stripe Front pouch pockets Self-fabric hem",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=DFZH"
+    },
+    {
+      "code": "DJP8500",
+      "title": "Hustlin USA Down Puff Jacket",
+      "price": "$150.00",
+      "category": "Men's",
+      "description": "For lofty protective warmth you just can't beat genuine down. 100% nylon shell 600 fill power down insulation elastic binding at cuff and hem",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/DJP8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=DJP8500"
+    },
+    {
+      "code": "DT7200",
+      "title": "Hustlin USA Definition Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton Screen printed logos on chest, arm and back",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/DT7200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=DT7200"
+    },
+    {
+      "code": "DT72001",
+      "title": "Hustlin USA Definition Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/DT72001-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=DT72001"
+    },
+    {
+      "code": "DZH7700",
+      "title": "Derby City Zipper Hoody",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/DZH7700-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=DZH7700"
+    },
+    {
+      "code": "ET7710",
+      "title": "Hustlin USA Eagle Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% preshrunk cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/ET7710-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=ET7710"
+    },
+    {
+      "code": "FB3800 WB",
+      "title": "Hustlin Flatbill Hat (White)",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "Flex Fit-Premium Fitted Hat Materials: 83% Acrylic 15% Wool 2% Spandex Sizes: S/M (6 7/8\" - 7 1/4\") L/XL (7 1/4\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/FB3800 WB-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=FB3800 WB"
+    },
+    {
+      "code": "FB3800-BW",
+      "title": "Hustlin Flatbill Hat",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "Flex Fit-Premium Fitted Hat Materials: 83% Acrylic 15% Wool 2% Spandex Sizes: S/M (6 7/8\" - 7 1/4\") L/XL (7 1/4\"-7 5/8\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/FB3800-BW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=FB3800-BW"
+    },
+    {
+      "code": "FC1",
+      "title": "Hustlin USA Inc. â€œMulti Logoâ€ Face Mask",
+      "price": "$15.00",
+      "category": "Men's",
+      "description": "Breathable Washable Very Comfortable 100% Polyester One Size Fits Most This mask is not certified and not for use in surgery of medical procedures. Reusable for one user..",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/FC1-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=FC1"
+    },
+    {
+      "code": "FC2",
+      "title": "Hustlin USA Inc. Face Mask",
+      "price": "$15.00",
+      "category": "Men's",
+      "description": "Breathable Washable Very Comfortable 100% Polyester One Size Fits Most This mask is not certified and not for use in surgery of medical procedures. Reusable for one user.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/FC2-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=FC2"
+    },
+    {
+      "code": "FLLS2700",
+      "title": "Flannel Long Sleeve Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "The Hustlin USA Flannel shirt takes the laid-back look to the next level. Ultra soft and just the right weight, it makes a statement with a classic plaid pattern and casual comfort. 4.4 ounce, 60/40 cotton poly flannel lightly brushed for softness open collar bias-cut yoke back shoulder pleats double button-flap chest pockets bias-cut pockets button through sleeve plackets adjustable cuffs",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/FLLS2700-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=FLLS2700"
+    },
+    {
+      "code": "GJ8500",
+      "title": "Hustlin USA Golf Jacket",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "100% Microfiber Matching Rib Knit Collar/Cuffs/Waistband Side Seam Pockets Embriodered Logos On Chest Back And Arm",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/GJ8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=GJ8500"
+    },
+    {
+      "code": "GL4600-BW",
+      "title": "Hustlin USA Girly Classic Long Sleeve (Black)",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton Machine Wash Cold Tumble Dry Low Very Comfortable",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/GL4600-BW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=GL4600-BW"
+    },
+    {
+      "code": "GP7700BG",
+      "title": "Hustlin USA Get Paid Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton Screen printed logos on chest, arm and back",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/GP7700BG-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=GP7700BG"
+    },
+    {
+      "code": "GW4400 Black",
+      "title": "Hustlin USA Girly Angel Wings (Black)",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "Baby Doll T 100% Pre Shrunk Cotton Very Comfortable Machine Wash Cold Tumble Dry Low",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/GW4400 BLACK-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=GW4400 Black"
+    },
+    {
+      "code": "GW4400 Grey",
+      "title": "Hustlin USA Girly Angel Wings (Grey)",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "Baby Doll T 100% Pre Shrunk Cotton Very Comfortable Machine Wash Cold Tumble Dry Low",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/GW4400 GREY-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=GW4400 Grey"
+    },
+    {
+      "code": "GZH7700",
+      "title": "New Gangster Zipper Hoody",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/GZH7700-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=GZH7700"
+    },
+    {
+      "code": "H5TTS",
+      "title": "Hustlin 5 Times T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/H5TTS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=H5TTS"
+    },
+    {
+      "code": "HAP-226",
+      "title": "Hustlin Apex Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Meet the Hustlin Apex Polo — built for those who stay driven and stand out. This high-performance polo combines a sleek athletic cut with a bold red-to-black gradient dot pattern for a powerful, modern look that represents the Hustlin mindset. Designed for comfort, motion, and everyday versatility, it transitions easily from active wear to elevated casual style. The mock-neck zip collar adds a sharp, contemporary edge, while the lightweight performance fabric keeps you comfortable throughout the day. Whether you’re on the move, at an event, or repping the Hustlin brand, the Apex Polo delivers top-tier presence and function. Features: Athletic performance fit Lightweight, breathable fabric Mock-neck quarter-zip collar Bold red/black apex gradient graphic design Hustlin USA chest branding Flexible, all-day comfort Ideal for active wear, casual style, and brand events",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HAP-226"
+    },
+    {
+      "code": "HB9200",
+      "title": "Hustlin for Booty Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HB9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HB9200"
+    },
+    {
+      "code": "HB9201",
+      "title": "Hustlin for Booty Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HB9201-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HB9201"
+    },
+    {
+      "code": "HBK2022",
+      "title": "Hustlin Bottle Koozie",
+      "price": "$15.00",
+      "category": "Men's",
+      "description": "An insulating sleeve used to keep a bottled beverage cold.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HBK2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HBK2022"
+    },
+    {
+      "code": "HC25",
+      "title": "Hustlin Chalk",
+      "price": "$3.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HC25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HC25"
+    },
+    {
+      "code": "HCC25",
+      "title": "Hustlin Claw",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HCC25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HCC25"
+    },
+    {
+      "code": "HDBP7400",
+      "title": "New! Hustlin Derby City \"The Best Play Here\" Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HDBP7400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HDBP7400",
+      "badge": "New"
+    },
+    {
+      "code": "HDFH1024",
+      "title": "Hustlin Dri Fit Hooded Sweat Shirt",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Dri Fit Hooded Sweat Shirt 100% Polyester. A very comfortable sweatshirt.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HDFH1024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HDFH1024"
+    },
+    {
+      "code": "HDLS",
+      "title": "Hooded Long Sleeve",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HDLS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HDLS"
+    },
+    {
+      "code": "HEH-1225",
+      "title": "Hustlin is Essential Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Hustlin Is Essential Hoodie Hustlin isn’t optional — it’s essential. The Hustlin Is Essential Hoodie represents commitment, drive, and the daily grind it takes to stay ahead. Designed for those who move with purpose, this hoodie delivers a bold statement with everyday comfort. Made from 100% premium cotton, it offers a soft yet durable feel that holds up through long days and late nights. The clean front graphic keeps the message sharp and powerful, making this hoodie easy to style whether you’re on the move or off the clock. Details: 100% Cotton Soft, heavyweight feel Classic pullover hoodie fit Front kangaroo pocket Adjustable drawstring hood Durable, high-quality print Built for the grind. Worn with purpose. Hustlin is essential.",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HEH-1225"
+    },
+    {
+      "code": "HFAIH",
+      "title": "Hustlin USA Fire and Ice Hoodie",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "100% Polyester. This item runs a size larger.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HFAIH-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HFAIH"
+    },
+    {
+      "code": "HFBTS",
+      "title": "Hustlin â€œFrancisco Bustamanteâ€ Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HFBTS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HFBTS"
+    },
+    {
+      "code": "HFLP24",
+      "title": "Hustlin Floral Lace Pajamas",
+      "price": "$45.00",
+      "category": "Men's",
+      "description": "Very Sexy Pajamas",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HFLP24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HFLP24"
+    },
+    {
+      "code": "HFR25",
+      "title": "Hustlin Flat Rack",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HFR25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HFR25"
+    },
+    {
+      "code": "HGH1225",
+      "title": "Hustlin USA Gorilla Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Hustlin USA Gorilla Hoodie Built for those who lead from the front. The Hustlin USA Gorilla Hoodie represents strength, dominance, and relentless drive. Crafted from 100% cotton, this hoodie delivers a heavyweight, comfortable feel with durability made for everyday wear. Featuring a powerful crowned gorilla graphic on the back—symbolizing leadership and hustle mentality—this piece makes a statement without saying a word. Finished with clean Hustlin branding, it’s designed for those who move with confidence and purpose. This isn’t just a hoodie. It’s a mindset. Details 100% cotton Heavyweight, premium construction Bold back graphic with Hustlin® branding Front pouch pocket Adjustable drawstring hood Ribbed cuffs and waistband Fit True to size Classic, comfortable fit Size up for a relaxed streetwear look Care Machine wash cold Tumble dry low or hang dry Do not iron directly on graphic Power. Focus. Hustlin.",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HGH1225"
+    },
+    {
+      "code": "HGS4500-B",
+      "title": "Hustlin USA General Shirt",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "55% Cotton 45% Polyester Open Colar Buttom Hem Full Front Button Up",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HGS4500-B-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HGS4500-B"
+    },
+    {
+      "code": "HHSS2024",
+      "title": "Hustlin Hooded Sweat Shirt",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "100% Cotton Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HHSS2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HHSS2024"
+    },
+    {
+      "code": "HJ1024",
+      "title": "Hustlin Jacket",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "Light weight versatile button up jacket. Very comfortable and goes with any outfit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HJ1024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HJ1024"
+    },
+    {
+      "code": "HJ2017",
+      "title": "New Hybrid Jacket",
+      "price": "$125.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HJ2017-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HJ2017"
+    },
+    {
+      "code": "HKTSH1225",
+      "title": "Hustlin Is the Key to Success Hooded Sweat Shirt",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Hustlin Is the Key to Success Hoodie Success isn’t given — it’s earned. The Hustlin Is the Key to Success Hoodie represents dedication, grind, and the mindset it takes to win. Designed for those who move with purpose, this hoodie delivers both comfort and a bold statement. Crafted from 100% premium cotton, it offers a soft, heavyweight feel with everyday durability. The striking front graphic features a detailed key and crest design, symbolizing discipline, focus, and the doors hustlin’ can open. Whether you’re on the grind, out making moves, or keeping it laid-back, this hoodie speaks without saying a word. Details: 100% Cotton Soft, heavyweight fabric Classic pullover hoodie fit Front pouch pocket Adjustable drawstring hood Durable, high-quality graphic print Wear the mindset. Unlock the grind. Hustlin is the key to success.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HKTSH1225-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HKTSH1225"
+    },
+    {
+      "code": "HLC24",
+      "title": "Hustlin Lace Chemise",
+      "price": "$45.00",
+      "category": "Men's",
+      "description": "A very sexy lace trimmed chemise.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HLC24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HLC24"
+    },
+    {
+      "code": "HLSBH",
+      "title": "Hustlin Longshore Flat Bill Hat",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HLSBH-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HLSBH"
+    },
+    {
+      "code": "HLV7400",
+      "title": "New Hustlin in Las Vegas Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HLV7400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HLV7400"
+    },
+    {
+      "code": "HMC25",
+      "title": "Hustlin/ Meucci Cue",
+      "price": "$600.00",
+      "category": "Men's",
+      "description": "Includes a pro shaft.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HMC25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMC25"
+    },
+    {
+      "code": "HMCG25",
+      "title": "Hustlin/ Meucci Cue",
+      "price": "$900.00",
+      "category": "Men's",
+      "description": "Includes a Graphite Shaft.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HMCG25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMCG25"
+    },
+    {
+      "code": "HMED2025",
+      "title": "Hustlin Medusa Hooded Sweat Shirt",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "🖤 Medusa Hooded Sweatshirt By Hustlin USA Clothing Co.® Turn heads with the bold Medusa Hooded Sweatshirt — where ancient power meets modern day Husltlin. Crafted from 100% premium cotton, this hoodie delivers unbeatable comfort and breathability while keeping your style sharp and fearless. The iconic Medusa graphic commands attention, surrounded by a striking Greek key pattern that symbolizes strength, focus, and ambition. The bold HUSTLIN® logo underneath makes it clear — you move with purpose, not permission. Perfect for cool nights, gym sessions, or laid-back streetwear vibes, this hoodie blends timeless myth with modern motivation. Details: 100% soft, heavyweight cotton Premium screen-printed Medusa + HUSTLIN® design Adjustable drawstring hood Kangaroo front pocket Ribbed cuffs and hem for a secure fit Unisex fit 🔥 KEEP HUSTLIN. Rule your game. Exclusively at Hustlin USA Clothing Co.®",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMED2025"
+    },
+    {
+      "code": "HMLL226",
+      "title": "Hustlin Multi Logo Leggings",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "Built for movement. Designed for Hustlin. Styled for the spotlight. The Hustlin Legging combines bold Hustlin® signature branding with performance comfort and street-ready style. Featuring an all-over Hustlin print, a vertical statement logo, and a functional side pocket, these leggings are made for women who move with purpose and are Hustlin with confidence. The sculpted, stretch-fit fabric hugs comfortably while allowing full mobility perfect for workouts, events, travel, or everyday power moves. Dress them up or train hard either way, you’re representing the Hustlin mindset. Features: Signature all-over Hustlin® print Bold vertical Hustlin logo on leg Convenient side pocket Stretch performance fabric Form-fitting, sculpted silhouette Designed for active & lifestyle wear Hustlin USA Clothing Co. branded How are you Hustlin?",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMLL226"
+    },
+    {
+      "code": "HMLS32022",
+      "title": "Hustlin â€œMotoâ€ Long Sleeve",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "100% Polyester. Very Comfortable fit. Runs true to size.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HMLS32022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMLS32022"
+    },
+    {
+      "code": "HMP2023",
+      "title": "New Hustlin Matrix Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Designed for the ultimate performance, this polo has a soft texture with Dri Fit moisture technology providing breathable comfort during and after play. Made of 100% polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HMP2023-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMP2023"
+    },
+    {
+      "code": "HMT-226",
+      "title": "Hustlin Medusa T",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "Bold, powerful, and unmistakably Hustlin — Medusa T-Shirt is designed to make a statement. Featuring the signature Medusa-inspired Hustlin graphic front and center, this tee blends strength and style into a clean, high-impact look. It’s built for women who move with confidence and live the Hustlin mindset every day. Made from 100% premium cotton, this shirt delivers a soft, breathable feel with all-day comfort and durability. The classic fit is made for casual wear, events, or representing your Hustlin brand lifestyle wherever you go. Features: 100% cotton construction Soft, breathable, all-day comfort Bold Hustlin Medusa front graphic Durable print for long-lasting wear Ideal for streetwear, casual outfits, and brand apparel",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMT-226"
+    },
+    {
+      "code": "HMU2022",
+      "title": "Hustlin Mens Underwear",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "100% Polyester A very comfortable fit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HMU2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HMU2022"
+    },
+    {
+      "code": "HNH1225",
+      "title": "Hustlin USA Native Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Hustlin USA Native Hoodie Bold heritage meets everyday hustle. The Hustlin USA Native Hoodie is crafted from 100% cotton for a soft, heavyweight feel that delivers comfort, durability, and timeless streetwear style. Featuring a striking Native-inspired emblem paired with classic Hustlin U.S.A. branding, this hoodie represents strength, pride, and authenticity. Designed to stand out while staying true to the grind, it’s built for cool days, late nights, and nonstop motion. This is more than a hoodie — it’s a statement of where you stand and how you move. Details 100% cotton Heavyweight, premium feel Front pouch pocket Adjustable drawstring hood Ribbed cuffs and waistband Bold Hustlin USA Native graphic Fit True to size Classic, comfortable fit Size up for a relaxed streetwear look Care Machine wash cold Tumble dry low or hang dry Do not iron directly on graphic Authentic. Bold. Hustlin.",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HNH1225"
+    },
+    {
+      "code": "HOBBH23",
+      "title": "Hustle or Be Broke Hooded Sweat Shirt",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "100% Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HOBBH23-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HOBBH23"
+    },
+    {
+      "code": "HOESW-7703",
+      "title": "Hustlin Over Everything Hooded Sweat Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% cotton heavy weight sweat shirt.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HOESW-7703-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HOESW-7703"
+    },
+    {
+      "code": "HOET-7702",
+      "title": "Hustlin Over Everything T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HOET-7702-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HOET-7702"
+    },
+    {
+      "code": "HP23",
+      "title": "H Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HP23-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HP23"
+    },
+    {
+      "code": "HPB25",
+      "title": "Hustlin Pool Balls",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HPB25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HPB25"
+    },
+    {
+      "code": "HPCBW",
+      "title": "Hustlin Patch",
+      "price": "$5.00",
+      "category": "Men's",
+      "description": "A no need to sew cloth adhesive patch.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HPCBW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HPCBW"
+    },
+    {
+      "code": "HPCWB",
+      "title": "Hustlin Patch",
+      "price": "$5.00",
+      "category": "Men's",
+      "description": "A no need to sew adhesive cloth patch",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HPCWB-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HPCWB"
+    },
+    {
+      "code": "HPG1001",
+      "title": "Hustlin Performance Glove",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "Constructed of the thinnest and most durable Lycra. Designed to be the best in drag resistance while still providing unmatched comfort and maximum feel. This billiard glove provides a smooth and steady stroke every time regardless of your play level.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HPG1001-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HPG1001"
+    },
+    {
+      "code": "HPRBW",
+      "title": "Hustlin Patch",
+      "price": "$5.00",
+      "category": "Men's",
+      "description": "A no need to sew cloth adhesive patch.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HPRBW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HPRBW"
+    },
+    {
+      "code": "HPRWB",
+      "title": "Hustlin Patch",
+      "price": "$5.00",
+      "category": "Men's",
+      "description": "A no need to sew cloth adhesive patch.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HPRWB-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HPRWB"
+    },
+    {
+      "code": "HR25",
+      "title": "Hustlin Rack",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HR25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HR25"
+    },
+    {
+      "code": "HR9200",
+      "title": "Hustlin USA Rider Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HR9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HR9200"
+    },
+    {
+      "code": "HRN7400",
+      "title": "New Hustlin in Reno Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HRN7400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HRN7400"
+    },
+    {
+      "code": "HS8500",
+      "title": "Hustlin USA Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "10 Oz. 100% Cotton Screen Print Logo on Chest and Arm Heavy Weight Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HS8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HS8500"
+    },
+    {
+      "code": "HS8500-BP",
+      "title": "Hustlin USA Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "10 Oz. 100% Cotton Screen Print Logo on Chest and Arm Heavy Weight Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HS8500-BP-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HS8500%2DBP"
+    },
+    {
+      "code": "HS8501",
+      "title": "Hustlin USA Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "10 Oz. 100% Cotton Screen Print Logo on Chest and Arm Heavy Weight Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HS8501-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HS8501"
+    },
+    {
+      "code": "HS8502",
+      "title": "Hustlin USA Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "10 Oz. 100% Cotton Screen Print Logo on Chest and Arm Heavy Weight Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HS8502-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HS8502"
+    },
+    {
+      "code": "HSB-226",
+      "title": "Hustlin Shoulder Bag",
+      "price": "$45.00",
+      "category": "Men's",
+      "description": "Compact, durable, and built for everyday Hustlin — the Hustlin Shoulder Bag is designed for people who stay on the move. Featuring a clean black finish with the Hustlin USA Clothing Co. logo on the front, this bag delivers low-profile street style with practical carry performance. Perfect for daily essentials, travel, events, and on-the-go lifestyles, this shoulder bag keeps your must-have items secure and within reach without the bulk of a full backpack. The adjustable strap provides a comfortable fit, while the structured body helps protect your gear throughout the day. Whether you’re heading out, hitting events, or repping the Hustlin brand, this bag is built to move how you move. Features: Compact, lightweight shoulder/crossbody design Durable fabric construction Adjustable shoulder strap for custom fit Secure zippered main compartment Clean black finish with Hustlin USA logo Ideal for phone, wallet, keys, and small gear Great for travel, streetwear, and everyday",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HSB-226-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HSB-226"
+    },
+    {
+      "code": "HT1024",
+      "title": "Hustlin T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HT1024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HT1024"
+    },
+    {
+      "code": "HT2024",
+      "title": "Hustlin Teddy",
+      "price": "$45.00",
+      "category": "Men's",
+      "description": "Sexy lace bodysuit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HT2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HT2024"
+    },
+    {
+      "code": "HT25",
+      "title": "Hustlin Tip",
+      "price": "$5.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HT25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HT25"
+    },
+    {
+      "code": "HUAFS24",
+      "title": "Hustlin USA â€œAmerican Flag Shirtâ€",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommended a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUAFS24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUAFS24"
+    },
+    {
+      "code": "HUB2025",
+      "title": "Hustlin USA Bridge",
+      "price": "$20.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUB2025-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUB2025"
+    },
+    {
+      "code": "HUICEH",
+      "title": "Hustlin USA â€œICEâ€ Hoodie",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUICEH-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUICEH"
+    },
+    {
+      "code": "HUJBCC34",
+      "title": "Hustlin USA/ JB Custom Case",
+      "price": "$480.00",
+      "category": "Men's",
+      "description": "3x4 Hustlin USA / JB Rugged Cue Case with back pack straps.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUJBCC34-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUJBCC34"
+    },
+    {
+      "code": "HUJBCC36",
+      "title": "Hustlin USA/ JB Custom Case",
+      "price": "$480.00",
+      "category": "Men's",
+      "description": "3x6 Hustlin USA JB Rugged Case with back pack straps.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUJBCC36-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUJBCC36"
+    },
+    {
+      "code": "HUMLS828",
+      "title": "Moto Long Sleeve",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Elevate your hustle with the Hustlin USA Moto Long Sleeve —where performance meets bold style. Engineered with lightweight, moisture-wicking fabric, this shirt keeps you cool, dry, and comfortable whether you’re Hustlin at the gym, shooting pool, or making moves all day. The gradient fade with a honeycomb pattern delivers a sharp, athletic edge, while the dynamic white streak accents give it a high-energy finish. Featuring the Hustlin USA Clothing Co. logo front and center, along with sleeve branding, this design makes a statement from every angle. Material: Premium dri-fit performance fabric Fit: Athletic cut for mobility and comfort Design: honeycomb fade into black with bold Hustlin logos Details: Long sleeve coverage for all-day wear Stay fresh, stay sharp, and keep hustlin.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUMLS828-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUMLS828"
+    },
+    {
+      "code": "HUMRT",
+      "title": "Hustlin USA â€œMoney Roseâ€ Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Soft spun cotton.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUMRT-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUMRT"
+    },
+    {
+      "code": "HUOH-825",
+      "title": "Hustlin USA Ombre Hoodie",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Hustlin USA Ombre Hoodie Step up your hustlin game with the Hustlin USA Ombre Hoodie—crafted for style, comfort, and performance. Built with a soft yet durable fabric blend, this hoodie keeps you warm while making a bold statement whether you’re on the move, at the gym, or repping your hustle on the streets. Featuring a sleek black-to-blue gradient fade, this piece is designed with bold Hustlin USA Clothing Co. branding across the chest, a sleeve logo hit, and a striking oversized Hustlin “H” emblem on the back. The classic kangaroo pocket and adjustable drawstring hood bring everyday function, while the athletic cut ensures a clean, modern fit. • Material: Premium soft-touch performance blend • Design: Black-to-blue gradient with bold Hustlin graphics • Features: Adjustable hood, front pouch pocket, ribbed cuffs & hem • Fit: Athletic cut for everyday hustle-ready wear Stay sharp. Stay comfortable. Always Hustlin.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUOH-825-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUOH-825"
+    },
+    {
+      "code": "HUPP-925",
+      "title": "Hustlin USA Prime Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Hustlin USA Prime Polo Bring refined Hustlin to the course, the office, or the streets with the Hustlin USA Prime Polo. Designed for those who demand both performance and style, this polo features a sleek black-to-white gradient with modern dot-fade detailing, giving it a crisp and contemporary look that stands out without trying too hard. Crafted from lightweight, breathable performance fabric, the Prime Polo keeps you cool and comfortable through long days and high-energy moments. The athletic fit, classic collar, and subtle Hustlin USA branding on the chest and sleeve deliver a sharp finish that works anywhere your hustle takes you. • Material: Premium moisture-wicking performance fabric • Design: Black collar with dot-fade gradient from dark to light • Details: Hustlin USA logo on chest and sleeve • Fit: Athletic cut for all-day comfort and mobility Stay sharp. Stay fresh. Stay Hustlin.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUPP-925-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUPP-925"
+    },
+    {
+      "code": "HUSAFH",
+      "title": "Hustlin USA Flag Hoodie",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "100% Polyester. This item runs a size larger.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUSAFH-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUSAFH"
+    },
+    {
+      "code": "HUSP-925",
+      "title": "Hustlin USA Spectrum Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUSP-925-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUSP-925"
+    },
+    {
+      "code": "HUTJ05",
+      "title": "Hustlin USA Track Jacket",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "A very popular jacket with a comfortable fit and zipper pockets. 100% Polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HUTJ05-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HUTJ05"
+    },
+    {
+      "code": "HV8400-B",
+      "title": "Hustlin USA Vest",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "Keep the warmth centered on your core in our Puffy Vest. With the same quilted lines as our Puffy Jackets, these styles are great for layering over a long sleeve shirt or under a jacket. Some feature a colorful lining. 100% polyester shell, 100% polyester lining, 6-ounce polyfill Zip-through cadet collar Hidden zippered chest pocket Reverse coil zipper Interior storm flap Interior zippered pocket Interior pocket with drawcord and toggle Front zippered pockets Open hem with drawcord and toggles for adjustability",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HV8400-B-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HV8400-B"
+    },
+    {
+      "code": "HVC-226",
+      "title": "Hustlin Vortex Coat",
+      "price": "$140.00",
+      "category": "Men's",
+      "description": "Built for cold weather and bold presence, the Hustlin Vortex Coat delivers premium warmth with unmistakable Hustlin USA style. Designed with a dynamic vortex-inspired pattern and signature Hustlin USA branding, this insulated coat blends streetwear attitude with everyday performance. The quilted, padded construction helps retain heat while remaining lightweight and comfortable for all-day wear. A full-zip front, high collar, and deep pockets add function to the fashion — making this coat ideal for travel, events, outdoor hustle, or daily winter wear. The mixed graphic panels and subtle all-over Hustlin pattern give it a standout look from every angle. Whether you’re on the move or making an entrance, the Hustlin Vortex Coat keeps your look sharp and keep your hustle warm. Features: Insulated quilted construction for warmth Signature Hustlin USA chest logo Vortex geometric graphic panel design All-over Hustlin pattern detailing Full front zipper closure High collar for wind protection Functional side pockets Lightweight feel with strong heat retention Streetwear + performance styling Stay warm. Stay sharp. Stay Hustlin.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/HVC-226-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=HVC-226"
+    },
+    {
+      "code": "I12Z2024",
+      "title": "Independence 1/2 Zip Long Sleeve",
+      "price": "$75.00",
+      "category": "Men's",
+      "description": "This performance style has a mock neck collar for a sporty look. 100% Polyester Dri-Fit fabric very comfortable and stylish fit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/I12Z2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=I12Z2024"
+    },
+    {
+      "code": "IGN7400",
+      "title": "New Hustlin USA \"I Got Next\" Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/IGN7400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=IGN7400"
+    },
+    {
+      "code": "IHTW-7704",
+      "title": "Iâ€™m Here to Win T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/IHTW-7704-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=IHTW-7704"
+    },
+    {
+      "code": "IP2024",
+      "title": "Independence Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/IP2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=IP2024"
+    },
+    {
+      "code": "JJ9900-J",
+      "title": "Hustlin USA Jean Jacket",
+      "price": "$100.00",
+      "category": "Men's",
+      "description": "Premium Quality Denim",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/JJ9900-J-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=JJ9900-J"
+    },
+    {
+      "code": "JP23",
+      "title": "Joker Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/JP23-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=JP23"
+    },
+    {
+      "code": "KS2017",
+      "title": "New King of Spade T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/KS2017-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=KS2017"
+    },
+    {
+      "code": "KT7600-B",
+      "title": "Hustlin USA Keep Hustlin Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/KT7600-B-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=KT7600-B"
+    },
+    {
+      "code": "KW1500-B",
+      "title": "Kids Wanna Play Sum? Shirt",
+      "price": "$20.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/KW1500-B-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=KW1500-B"
+    },
+    {
+      "code": "KWP3000 BW",
+      "title": "Kids Hustlin USA Wanna Play Sum Shirt (Black/White)",
+      "price": "$20.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton Screen printed logoon chest, back and arm.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/KWP3000 BW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=KWP3000 BW"
+    },
+    {
+      "code": "L79200",
+      "title": "Hustlin USA Lucky 7 Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/L79200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=L79200"
+    },
+    {
+      "code": "LBKJ25",
+      "title": "Ladies Block Jacket",
+      "price": "$75.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LBKJ25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LBKJ25"
+    },
+    {
+      "code": "LDFZH23",
+      "title": "Ladies Dri Fit Hooded Sweat Shirt",
+      "price": "$75.00",
+      "category": "Men's",
+      "description": "With color block ragalan sleeves wicks moisture and fights static. 5.5-ounce, 100% polyester Ragalan sleeves Rib knit cuffs Self fabric hem",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LDFZH23-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LDFZH23"
+    },
+    {
+      "code": "LDJ25",
+      "title": "Ladies Digi Jacket",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Very comfortable fit with a polished look. 7.4-ounce, 100% polyester fleece Front zipper pockets Open cuffs and hem",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LDJ25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LDJ25"
+    },
+    {
+      "code": "LFJ8501",
+      "title": "Ladies Flex Jacket",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Made to move, this is a figure flattering essential with plenty of stretch. 88/12 poly/ spandex cadet collar thumbholes front open pocket",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LFJ8501-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LFJ8501"
+    },
+    {
+      "code": "LHMT-226",
+      "title": "Ladies Hustlin Medusa T",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "Bold, powerful, and unmistakably Hustlin — the Ladies Medusa T-Shirt is designed to make a statement. Featuring the signature Medusa-inspired Hustlin graphic front and center, this tee blends strength and style into a clean, high-impact look. It’s built for women who move with confidence and live the Hustlin mindset every day. Made from 100% premium cotton, this shirt delivers a soft, breathable feel with all-day comfort and durability. The flattering ladies fit and classic V-neck cut make it perfect for casual wear, events, or representing your Hustlin brand lifestyle wherever you go. Features: 100% cotton construction Soft, breathable, all-day comfort Flattering ladies fit Classic V-neck style Bold Hustlin Medusa front graphic Durable print for long-lasting wear Ideal for streetwear, casual outfits, and brand apparel",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LHMT-226"
+    },
+    {
+      "code": "LJ5000-B",
+      "title": "Hustlin USA Letterman Jacket",
+      "price": "$200.00",
+      "category": "Men's",
+      "description": "Letterman Jacket Wool & Leather Letterman Jacket",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LJ5000-B-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LJ5000-B"
+    },
+    {
+      "code": "LMP8500",
+      "title": "Ladies Mesh Polo",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "A very popular style because it is cut for a lady and breathes very well. 100% polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LMP8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LMP8500"
+    },
+    {
+      "code": "LPT2300",
+      "title": "Ladies Hustlin T",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt very comfortable style ladies T with a v neck.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LPT2300-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LPT2300"
+    },
+    {
+      "code": "LS7001",
+      "title": "Hustlin USA Long Sleeve",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LS7001-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LS7001"
+    },
+    {
+      "code": "LS7002",
+      "title": "Hustlin USA Long Sleeve",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LS7002-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LS7002"
+    },
+    {
+      "code": "LS7103",
+      "title": "Hustlin USA Long Sleeve",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LS7103-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LS7103"
+    },
+    {
+      "code": "LS7104",
+      "title": "Hustlin USA Long Sleeve",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton (Picture) Tony Stewart and Tony Hargain",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/LS7104-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=LS7104"
+    },
+    {
+      "code": "MBKJ25",
+      "title": "Mens Block Jacket",
+      "price": "$75.00",
+      "category": "Men's",
+      "description": "Snag-resistant with a matte finish and contrast color detailing throughout, this double knit jacket is right on trend with moisture wicking performance. 7.1-ounce, 100% polyester Three panel hood with draw cord toggles. Set in sleeves. Front pouch pockets. Rib knit cuffs and hem.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/MBKJ25-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=MBKJ25"
+    },
+    {
+      "code": "MDTT23",
+      "title": "Mens Dot Tank Top",
+      "price": "$40.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/MDTT23-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=MDTT23"
+    },
+    {
+      "code": "MHP24",
+      "title": "Marble H Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/MHP24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=MHP24"
+    },
+    {
+      "code": "ML9700",
+      "title": "Hustlin USA Major League Hustlin Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/ML9700-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=ML9700"
+    },
+    {
+      "code": "MMP-4701",
+      "title": "Madagascar Mesh Polo",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "This moisture-wicking, snag resistant polo gradually blends a heather look with an all over sublimated print for an innovative take on traditional athletic colors. 4.9 ounce, 100% polyester sublimated jersey Tag-free label Self-fabric collar 3-button placket with dyed to match buttons Set in, open hem sleeves Side vents",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/MMP-4701-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=MMP-4701"
+    },
+    {
+      "code": "MP8000",
+      "title": "Hustlin USA Mesh Polo Shirt",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "100% Polyester Embroidered Logo Lightweight and breathable, this shirt features a subtle jacquard texture Very comfortable",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/MP8000-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=MP8000"
+    },
+    {
+      "code": "MP9600",
+      "title": "Hustlin USA Money Power Respect Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/MP9600-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=MP9600"
+    },
+    {
+      "code": "MS9100",
+      "title": "Hustlin USA Manufacturing Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/MS9100-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=MS9100"
+    },
+    {
+      "code": "NA3500",
+      "title": "Hustlin USA New Age Trucker Hat",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "Stretchable Polyester mesh spandex side & back, with ComfortFit design, solid colors, 6 panel, mid profile, hard buckram with silver undervisor. Stetches to fit a wide variety of head sizes comfortably. Materials: 55% Polyester 43% Cotton 2% Spandex Size: One Size Fits All : (6-7/8\" -7-1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NA3500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NA3500"
+    },
+    {
+      "code": "NA3500-B",
+      "title": "Hustlin USA New Age Trucker Hat",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "Stretchable Polyester mesh spandex side & back, with ComfortFit design, solid colors, 6 panel, mid profile, hard buckram with silver undervisor. Stetches to fit a wide variety of head sizes comfortably. Materials: 55% Polyester 43% Cotton 2% Spandex Size: One Size Fits All : (6-7/8\" -7-1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NA3500-B-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NA3500-B"
+    },
+    {
+      "code": "NATI200-NV",
+      "title": "Hustlin USA Native Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shruk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NATI200-NV-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NATI200-NV"
+    },
+    {
+      "code": "NE9200",
+      "title": "Hustlin USA New Eagle Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NE9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NE9200"
+    },
+    {
+      "code": "NGLS2017",
+      "title": "New Gangster Long Sleeve",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NGLS2017-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NGLS2017"
+    },
+    {
+      "code": "NHLVLS",
+      "title": "New Hustlin in Las Vegas Long Sleeve",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NHLVLS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NHLVLS"
+    },
+    {
+      "code": "NLPD2022",
+      "title": "Ladies Polo Dress",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "100 Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NLPD2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NLPD2022"
+    },
+    {
+      "code": "NRP2022",
+      "title": "Retro Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "100% Polyester. A well cut polo made out of a breathable fabric.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/NRP2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=NRP2022"
+    },
+    {
+      "code": "OGZH7700",
+      "title": "Hustlin USA Zipper Hooded Sweat Shirt",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/OGZH7700-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=OGZH7700"
+    },
+    {
+      "code": "PT24",
+      "title": "Philippines T",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/PT24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=PT24"
+    },
+    {
+      "code": "RA7700",
+      "title": "Hustlin USA Wrap Around Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RA7700-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RA7700"
+    },
+    {
+      "code": "RA7700-GY",
+      "title": "Hustlin USA Wrap Around Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RA7700-GY-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RA7700-GY"
+    },
+    {
+      "code": "RFLNEL",
+      "title": "Flannel",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Ultra soft and just the right weight. 60/40 cotton/ poly flannel.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RFLNEL-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RFLNEL"
+    },
+    {
+      "code": "RLS7001",
+      "title": "Reno Hustlin USA Long Sleeve",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RLS7001-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RLS7001"
+    },
+    {
+      "code": "RP7700",
+      "title": "New! Hustlin USA Recession Proof Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RP7700-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RP7700",
+      "badge": "New"
+    },
+    {
+      "code": "RTS",
+      "title": "Raptor T",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% Polyester",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RTS-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RTS"
+    },
+    {
+      "code": "RUL100",
+      "title": "Hustlin USA Rolling Upright Luggage",
+      "price": "$150.00",
+      "category": "Men's",
+      "description": "At 20 Inches, our wheeled suitcase is the ideal size for U.S. and international carry-on luggage. With sturdy inline wheels, an expandable handle and clever convenience features, Hustlin USA sees you through travel safely and reliably. 1680 denier ballistic nylon for strength and durability Convenient side handle Hidden web strap to attach separate bag Two zip-close front pockets Built-in ID tag and holder on backside Inside mesh packets Dimensions: 22\"h x 14\"w x 9\"d; Approx. 2,772 cubic inches",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RUL100-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RUL100"
+    },
+    {
+      "code": "RZH8400",
+      "title": "Reno Hustlin USA Zippered Hoodie",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "11 oz Heavy Weight Zippered Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/RZH8400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=RZH8400"
+    },
+    {
+      "code": "SC3400",
+      "title": "Scull Cap",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "Scull Cap Ultra Fine Knit Acrylic Size: One Size Fits All",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SC3400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SC3400"
+    },
+    {
+      "code": "SC3400 RW",
+      "title": "Hustlin Scull Cap (Red)",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "Scull Cap Ultra Fine Knit Acrylic Size: One Size Fits All",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SC3400 RW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SC3400 RW"
+    },
+    {
+      "code": "SC3401",
+      "title": "Scull Cap",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "Scull Cap Ultra Fine Knit Acrylic Size: One Size Fits All",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SC3401-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SC3401"
+    },
+    {
+      "code": "SJ8500",
+      "title": "Hustlin USA Hybrid Sport Jacket",
+      "price": "$150.00",
+      "category": "Men's",
+      "description": "Our new Hustlin USA Sport Jacket has clean lines and quilted panels for a thoroughly modern look. Great item for snowboarding or biking! 100% Polyester shell, 100% polyerster lining Zip-through cadet collar Interior zippered pocket Front zippered pockets Open hem with drawcord and toggles for adjustability",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SJ8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SJ8500"
+    },
+    {
+      "code": "SMNP24",
+      "title": "Smoke Mock Neck Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SMNP24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SMNP24"
+    },
+    {
+      "code": "SMNZU24",
+      "title": "Hustlin USA â€œSmokeâ€ Mock Neck Zip Polo Shirt",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SMNZU24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SMNZU24"
+    },
+    {
+      "code": "SNBT-7703",
+      "title": "Snap Back Trucker Hat",
+      "price": "$35.00",
+      "category": "Men's",
+      "description": "47% Cotton/ 25% Polyester/ 25% Nylon Contrast trucker mesh. Matching plastic snap. Hard buckram. Matching under visor.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SNBT-7703-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SNBT-7703"
+    },
+    {
+      "code": "SP2024",
+      "title": "Smoke Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "This performance style has a flat knit collar for a classic look. 100% Polyester Dri-Fit fabric very comfortable and stylish fit.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SP2024-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SP2024"
+    },
+    {
+      "code": "SP24",
+      "title": "Slasher Polo",
+      "price": "$70.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SP24-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SP24"
+    },
+    {
+      "code": "SS9200",
+      "title": "Hustlin USA Spade Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SS9200-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SS9200"
+    },
+    {
+      "code": "SS9201",
+      "title": "Hustlin USA Spade Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SS9201-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SS9201"
+    },
+    {
+      "code": "ST23",
+      "title": "Slasher T",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "Premium Quality Dri Fit. Athletic fit recommend a size up.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/ST23-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=ST23"
+    },
+    {
+      "code": "SX9100",
+      "title": "Hustlin USA Sexy T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/SX9100-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=SX9100"
+    },
+    {
+      "code": "T47300",
+      "title": "Hustlin USA 24/7 T Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Pre Shrunk Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/T47300-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=T47300"
+    },
+    {
+      "code": "TS4500-B",
+      "title": "Hustlin USA Tournament Shirt (Black)",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "83/17 Polynosic/Poly Blend Silk Feel 2 Back Pleats Front Pocket Very Comfortable",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/TS4500-B-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=TS4500-B"
+    },
+    {
+      "code": "TS8200-BW",
+      "title": "Hustlin USA Tournament Shirt (Black)",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "83/17 Polynosic/Poly Blend Silk Feel 2 Back Pleats Front Pocket Very Comfortable",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/TS8200-BW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=TS8200-BW"
+    },
+    {
+      "code": "TS8200-WB",
+      "title": "Hustlin USA Tournament Shirt (White)",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "83/17 Polynosic/Poly Blend Silk Feel 2 Back Pleats Front Pocket Very Comfortable",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/TS8200-WB-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=TS8200-WB"
+    },
+    {
+      "code": "TY4400",
+      "title": "Hustlin USA Tell Your Man (Black)",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/TY4400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=TY4400"
+    },
+    {
+      "code": "UMLS-2022",
+      "title": "Union Made Long Sleeve",
+      "price": "$60.00",
+      "category": "Men's",
+      "description": "Breathable and very comfortable fit. 100% polyester.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/UMLS-2022-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=UMLS-2022"
+    },
+    {
+      "code": "VR3700-BW",
+      "title": "Hustlin USA Visor",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "Hustlin Flex Fit Visor Materials: 63% Polyester 34% Cotton 3% Spandex Sizes: One Size Fits All (6 7/8\" - 7 1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/VR3700-BW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=VR3700-BW"
+    },
+    {
+      "code": "VR3700-WB",
+      "title": "Hustlin USA Visor",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "Hustlin Flex Fit Visor Materials: 63% Polyester 34% Cotton 3% Spandex Sizes: One Size Fits All (6 7/8\" - 7 1/2\")",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/VR3700-WB-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=VR3700-WB"
+    },
+    {
+      "code": "VT7300",
+      "title": "Hustlin USA Vintage Shirt",
+      "price": "$30.00",
+      "category": "Men's",
+      "description": "100% Cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/VT7300-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=VT7300"
+    },
+    {
+      "code": "VWBJ2023",
+      "title": "Varsity Windbreaker Jacket",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "Light weight insulated jacket.",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/VWBJ2023-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=VWBJ2023"
+    },
+    {
+      "code": "WB8500",
+      "title": "Hustlin USA Windbreaker",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "100% nylon shell Flannel-lined body",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WB8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WB8500"
+    },
+    {
+      "code": "WBCA-2401",
+      "title": "WBCA 24th Annual Regional Championship Shirt",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "100% soft spun cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WBCA-2401-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WBCA-2401"
+    },
+    {
+      "code": "WBCA-2402",
+      "title": "Ladies WBCA 24th Annual Regional Championship T",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "100% soft spun cotton",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WBCA-2402-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WBCA-2402"
+    },
+    {
+      "code": "WBCA-8B25L",
+      "title": "Ladies WBCA 25th Anniversary Champion T Shirt",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "100% Soft Spun Cotton V Neck Ladies T Shirt",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WBCA-8B25L"
+    },
+    {
+      "code": "WBCA-8B25M",
+      "title": "WBCA 25th Anniversary T Shirt",
+      "price": "$25.00",
+      "category": "Men's",
+      "description": "100% Cotton T Shirt",
+      "image": "",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WBCA-8B25M"
+    },
+    {
+      "code": "WJ2017",
+      "title": "Wool Jacket",
+      "price": "$80.00",
+      "category": "Men's",
+      "description": "",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WJ2017-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WJ2017"
+    },
+    {
+      "code": "WK8500",
+      "title": "Hustlin USA Work Jacket",
+      "price": "$150.00",
+      "category": "Men's",
+      "description": "Contructed from durable cotton canvas with tripple stitching. Corduroy Collar Metal Zippers Two-Snap Sleeves for adjustability",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WK8500-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WK8500"
+    },
+    {
+      "code": "WS8100 BW",
+      "title": "Hustlin USA Work Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "65% Polyester / 35% Cotton Machine Wash Tumble Dry",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WS8100 BW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WS8100 BW"
+    },
+    {
+      "code": "WS8100 NW",
+      "title": "Hustlin USA Work Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "65% Polyester / 35% Cotton Full Front Button Up Machine Wash Tumble Dry",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WS8100 NW-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WS8100 NW"
+    },
+    {
+      "code": "WS8100 WB",
+      "title": "Hustlin USA Work Shirt",
+      "price": "$50.00",
+      "category": "Men's",
+      "description": "65% Polyester / 35% Cotton Full Front Button Up Machine Wash Tumble Dry",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/WS8100 WB-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=WS8100 WB"
+    },
+    {
+      "code": "ZH8400",
+      "title": "Hustlin USA Zippered Hoodie",
+      "price": "$7,000.00",
+      "category": "Men's",
+      "description": "Heavy Weight Zippered Hooded Sweat Shirt",
+      "image": "https://www.hustlinusa.com/v/vspfiles/photos/ZH8400-2T.jpg",
+      "url": "https://www.hustlinusa.com/ProductDetails.asp?ProductCode=ZH8400"
+    }
+  ]
+}
